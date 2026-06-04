@@ -1,0 +1,5 @@
+controller,survival_rate_pct,mean_settling_s,mean_energy,mean_peak_deg
+PID,100.00,1.7495,15.2387,6.8679
+LQR,100.00,1.4250,22.6680,7.6803
+MPC,100.00,1.4070,23.5857,7.6317
+RL,100.00,1.1935,20.2073,2.5817
